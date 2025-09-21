@@ -1,0 +1,2 @@
+# Computer-Vision-project-Pressing-Intensity-Ananlysis-of-a-football-game
+A computer vision system to analyze the pressing intensity of football matches using YOLOv8 and OpenCV. The system incorporated K-means clustering for team identification and applied dynamic perspective transformation to compute real-time player speed and distance metrics. Generated heatmaps, pressing-intensity scores, and annotated match videos.
